@@ -1,0 +1,1 @@
+When adding an image to an event, the image must be 150px by 150px
