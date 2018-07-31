@@ -1,0 +1,1 @@
+The archives page has been modified to only show posts that are in the news category. This means any other category (IE: Faculty) will not show up in any archives. When you want to categorize a post, use the tags instead.
