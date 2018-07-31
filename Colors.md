@@ -1,15 +1,15 @@
-$white: #fff 
-$grayDark: #333132 
-$blue: #00529b 
-$blueDark: #084b81 
-$blueLight: (background of blocks) #3E7198 
-$orangeLight: (link hover) #eba171 
-$orange: (links) #f37021 
-$orangeDark: #bc581a
-$beige: #faf8f1 
-$beigeLight: #fffdf5
-$beigeDark: #eae5d7 
-$cyan: #a9dcda 
-$teal: #d4edec 
-$red: #ed1c24 
-$redLight: #f00 
+$white: #fff <br/>
+$grayDark: #333132 <br/>
+$blue: #00529b <br/>
+$blueDark: #084b81 <br/>
+$blueLight: (background of blocks) #3E7198 <br/>
+$orangeLight: (link hover) #eba171 <br/>
+$orange: (links) #f37021 <br/>
+$orangeDark: #bc581a <br/>
+$beige: #faf8f1 <br/>
+$beigeLight: #fffdf5 <br/>
+$beigeDark: #eae5d7 <br/>
+$cyan: #a9dcda <br/>
+$teal: #d4edec <br/>
+$red: #ed1c24 <br/>
+$redLight: #f00 <br/>
